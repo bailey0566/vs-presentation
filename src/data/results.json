@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "study_focus": "AI-supported writing, cognitive load, and effectiveness",
+    "note": "Items are ranked within each category from highest to lowest mean."
+  },
+
+  "sample_sizes": {
+    "total": 150,
+    "regression": 150,
+    "mediation": 203
+  },
+
+  "participants": {
+    "N": 150,
+    "age": { "mean": 25.35, "sd": 11.10 },
+    "writing_skill": { "mean": 6.89, "sd": 2.09 },
+    "ai_use": { "mean": 4.63, "sd": 2.85 },
+    "hours_writing": { "mean": 7.01, "sd": 3.79 }
+  },
+
+  "reliability": [
+    { "scale": "Monitoring", "label": "Monitoring Strategies", "items": 8, "alpha": 0.92 },
+    { "scale": "Review", "label": "Review Strategies", "items": 6, "alpha": 0.94 },
+    { "scale": "Extraneous", "label": "Extraneous Load", "items": 5, "alpha": 0.87 },
+    { "scale": "Germane", "label": "Germane Load", "items": 5, "alpha": 0.95 },
+    { "scale": "Effectiveness", "label": "AI Effectiveness", "items": 4, "alpha": 0.94 }
+  ],
+
+  "ranked_items": {
+    "Monitoring": [
+      { "item": "Formatting", "mean": 5.65, "sd": 1.40 },
+      { "item": "Paragraph organization", "mean": 5.64, "sd": 1.52 },
+      { "item": "Grammar/structure", "mean": 5.63, "sd": 1.40 },
+      { "item": "Wording/phrasing", "mean": 5.44, "sd": 1.50 },
+      { "item": "Logical structure", "mean": 5.36, "sd": 1.50 },
+      { "item": "Alignment with assignment", "mean": 5.24, "sd": 1.60 },
+      { "item": "Transitions", "mean": 4.50, "sd": 1.84 },
+      { "item": "Continue paragraph", "mean": 4.42, "sd": 1.90 }
+    ],
+
+    "Review": [
+      { "item": "Reduce redundancy", "mean": 5.01, "sd": 1.68 },
+      { "item": "Reorganize text", "mean": 4.94, "sd": 1.63 },
+      { "item": "Improve content", "mean": 4.86, "sd": 1.70 },
+      { "item": "Conclusion generation", "mean": 4.80, "sd": 1.79 },
+      { "item": "Academic tone", "mean": 4.74, "sd": 1.82 },
+      { "item": "Major revision", "mean": 4.51, "sd": 1.88 }
+    ],
+
+    "Extraneous": [
+      { "item": "Complexity", "mean": 4.87, "sd": 1.67 },
+      { "item": "Verify alignment", "mean": 4.77, "sd": 1.70 },
+      { "item": "Extra steps", "mean": 4.76, "sd": 1.62 },
+      { "item": "Distraction", "mean": 4.57, "sd": 1.72 },
+      { "item": "Prompt effort", "mean": 4.27, "sd": 1.95 }
+    ],
+
+    "Germane": [
+      { "item": "Compare AI vs own ideas", "mean": 5.20, "sd": 1.45 },
+      { "item": "Motivation to revise", "mean": 5.09, "sd": 1.50 },
+      { "item": "Deep thinking", "mean": 5.00, "sd": 1.60 },
+      { "item": "Identify connections", "mean": 4.97, "sd": 1.55 },
+      { "item": "Organize ideas", "mean": 4.94, "sd": 1.56 }
+    ],
+
+    "Effectiveness": [
+      { "item": "Clarity", "mean": 5.02, "sd": 1.55 },
+      { "item": "Efficiency", "mean": 4.98, "sd": 1.56 },
+      { "item": "Speed", "mean": 4.96, "sd": 1.71 },
+      { "item": "Quality", "mean": 4.92, "sd": 1.64 }
+    ]
+  },
+
+  "correlations": {
+    "variables": [
+      "Monitoring","Review","Extraneous","Germane",
+      "Effectiveness","Age","Writing_Skill","AI_Use","Hours"
+    ],
+    "matrix": [
+      [1, 0.84, 0.28, 0.60, 0.72, 0.07, 0.07, 0.48, 0.16],
+      [0.84, 1, 0.39, 0.56, 0.70, -0.10, -0.01, 0.48, 0.15],
+      [0.28, 0.39, 1, 0.47, 0.33, -0.10, -0.02, 0.16, 0.10],
+      [0.60, 0.56, 0.47, 1, 0.73, 0.13, 0.14, 0.46, 0.15],
+      [0.72, 0.70, 0.33, 0.73, 1, 0.06, 0.07, 0.45, 0.08],
+      [0.07, -0.10, -0.10, 0.13, 0.06, 1, 0.21, 0.10, 0.05],
+      [0.07, -0.01, -0.02, 0.14, 0.07, 0.21, 1, 0.20, 0.08],
+      [0.48, 0.48, 0.16, 0.46, 0.45, 0.10, 0.20, 1, 0.31],
+      [0.16, 0.15, 0.10, 0.15, 0.08, 0.05, 0.08, 0.31, 1]
+    ]
+  },
+
+  "regression": {
+    "model": {
+      "R": 0.82,
+      "R2": 0.67,
+      "adj_R2": 0.66,
+      "F": 42.05,
+      "df": [7,142],
+      "p": "<.001"
+    },
+    "coefficients": [
+      { "predictor": "Germane", "label": "Germane Load", "B": 0.53, "beta": 0.55, "SE": 0.08, "t": 6.94, "p": "<.001" },
+      { "predictor": "Monitoring", "label": "Monitoring Strategies", "B": 0.30, "beta": 0.25, "SE": 0.11, "t": 2.61, "p": 0.010 },
+      { "predictor": "Review", "label": "Review Strategies", "B": 0.25, "beta": 0.23, "SE": 0.09, "t": 2.70, "p": 0.008 },
+      { "predictor": "Extraneous", "label": "Extraneous Load", "B": -0.07, "beta": -0.08, "SE": 0.06, "t": -1.16, "p": 0.250 },
+      { "predictor": "AI Use", "label": "AI Use Frequency", "B": 0.00, "beta": 0.01, "SE": 0.03, "t": 0.11, "p": 0.913 },
+      { "predictor": "Writing Skill", "label": "Writing Skill", "B": -0.01, "beta": -0.02, "SE": 0.04, "t": -0.31, "p": 0.757 },
+      { "predictor": "Age", "label": "Age", "B": 0.00, "beta": 0.02, "SE": 0.01, "t": 0.19, "p": 0.853 },
+      { "predictor": "Intercept", "label": "Intercept", "B": -0.03, "SE": 0.46, "t": -0.07, "p": 0.946 }
+    ]
+  },
+
+  "mediation": [
+    { "predictor": "Monitoring", "effect": "indirect", "value": 0.31, "ci": [0.14, 0.49], "p": "<.001" },
+    { "predictor": "Monitoring", "effect": "direct", "value": 0.22, "ci": [-0.03, 0.52], "p": 0.091 },
+    { "predictor": "Monitoring", "effect": "total", "value": 0.53, "ci": [0.24, 0.80], "p": "<.001" },
+    { "predictor": "Monitoring", "effect": "prop", "value": 0.58, "ci": [0.26, 1.10], "p": "<.001" },
+
+    { "predictor": "Review", "effect": "indirect", "value": 0.10, "ci": [0.01, 0.21], "p": 0.028 },
+    { "predictor": "Review", "effect": "direct", "value": 0.20, "ci": [0.03, 0.37], "p": 0.024 },
+    { "predictor": "Review", "effect": "total", "value": 0.30, "ci": [0.11, 0.48], "p": 0.004 },
+    { "predictor": "Review", "effect": "prop", "value": 0.34, "ci": [0.04, 0.81], "p": 0.032 }
+  ]
+}
