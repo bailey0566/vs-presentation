@@ -1,10 +1,13 @@
 {
   "files": {
-    "main.js": "/vs-presentation/static/js/main.dd8a712d.js",
+    "main.css": "/vs-presentation/static/css/main.a11d3418.css",
+    "main.js": "/vs-presentation/static/js/main.64e2fd5e.js",
     "index.html": "/vs-presentation/index.html",
-    "main.dd8a712d.js.map": "/vs-presentation/static/js/main.dd8a712d.js.map"
+    "main.a11d3418.css.map": "/vs-presentation/static/css/main.a11d3418.css.map",
+    "main.64e2fd5e.js.map": "/vs-presentation/static/js/main.64e2fd5e.js.map"
   },
   "entrypoints": [
-    "static/js/main.dd8a712d.js"
+    "static/css/main.a11d3418.css",
+    "static/js/main.64e2fd5e.js"
   ]
 }
